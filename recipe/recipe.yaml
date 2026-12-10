@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: google-cloud-aiplatform
-  version: "2.11.0"
+  version: "2.12.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/google_cloud_aiplatform-${{ version }}.tar.gz
-  sha256: e504fec4e72cfa7011ed01b2064596c46d6bf40adee82e347ff52ab8c0fe79de
+  sha256: 0ecb4013864c477df8a21103a308695490208c98216ae564e3c85223bace39c3
 
 build:
   number: 0
